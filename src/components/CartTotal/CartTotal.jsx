@@ -1,14 +1,11 @@
-function CartTotal({ cartItems }) {
-    // Calculate total price
-    let totalPrice = cartItems.reduce((total, item) => {
-        return total + (parseFloat(item.price) * item.quantity);
-    }, 0);
 
-    return (
-        <div className="cart-total">
-            <strong>Total: ${totalPrice.toFixed(2)}</strong>
-        </div>
+function CartTotal({ cartItems }) {
+    const totalPrice = cartItems.reduce(
+        (total, { price, quantity }) => total + parseFloat(price) * quantity,
+        0
     );
+
+    return <div className="cart-total">Total: ${totalPrice.toFixed(2)}</div>;
 }
 
 export default CartTotal;

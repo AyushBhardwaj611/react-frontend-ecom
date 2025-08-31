@@ -1,5 +1,6 @@
 import { useState, useEffect, memo } from "react";
-import ProductCard from "../ProductCard";  
+import ProductCard from "../ProductCard";
+import Categories from "../Categories";
 import { Link } from "react-router-dom";
 
 const gp = [
@@ -84,6 +85,7 @@ function getProductsApi(callback) {
                       removeFromCart={removeFromCart} */ />;  
                 })
             )}
+            <Categories />
         </div>
     );
 }

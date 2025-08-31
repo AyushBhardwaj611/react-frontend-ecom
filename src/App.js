@@ -3,6 +3,7 @@ import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import ProductsPage from './Pages/ProductsPage';
 import CartPage from './Pages/CartPage';
 import CartContext from "./Context/CartContext";
+import NotFoundPage from './Pages/NotFoundPage';
 import './App.css';
 
 
@@ -33,6 +34,7 @@ function App() {
           <Routes>
             <Route path="/" element={<ProductsPage />} />
             <Route path="/cart" element={<CartPage />} />
+            <Route path="*" element={<NotFoundPage />} />
           </Routes>
         </Router>
       </CartContext.Provider>
@@ -41,3 +43,5 @@ function App() {
 }
 
 export default App;
+
+//<Switch> was replaced by <Routes> in the latest  version of react

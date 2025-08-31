@@ -1,5 +1,5 @@
 import CartTotal from "../CartTotal";
-import CartContext from "../../Context/CartContext";
+import CartContext from "../Context/CartContext";
 import { useContext } from "react";
 
 function Cart() {
